@@ -1,0 +1,68 @@
+{
+  "budget_usd": 2.0,
+  "price_per_hour": 1.29,
+  "total_minutes": 93.0,
+  "setup_minutes": 12.0,
+  "shutdown_buffer_minutes": 5.0,
+  "usable_minutes": 76.0,
+  "artifacts": {
+    "bundle": {
+      "path": "experiments/cloud_training_bundle_with_data.zip",
+      "exists": true,
+      "size_mb": 11.29
+    },
+    "commands": {
+      "path": "experiments/gpu_training_commands.md",
+      "exists": true,
+      "size_mb": 0.0
+    },
+    "videotuna_train_csv": {
+      "path": "data/exports/videotuna/train.csv",
+      "exists": true,
+      "size_mb": 0.02
+    },
+    "opensora_train_csv": {
+      "path": "data/exports/opensora/train.csv",
+      "exists": true,
+      "size_mb": 0.02
+    },
+    "train_manifest": {
+      "path": "data/manifests/train_curated.jsonl",
+      "exists": true,
+      "size_mb": 0.05,
+      "items": 22
+    },
+    "val_manifest": {
+      "path": "data/manifests/val_curated.jsonl",
+      "exists": true,
+      "size_mb": 0.02,
+      "items": 5
+    }
+  },
+  "example_gpu_minutes": [
+    {
+      "name": "RTX 6000 24GB",
+      "price_per_hour": 0.69,
+      "use": "cheapest useful smoke test",
+      "minutes_for_budget": 173.9
+    },
+    {
+      "name": "A6000 48GB",
+      "price_per_hour": 1.09,
+      "use": "better VRAM headroom",
+      "minutes_for_budget": 110.1
+    },
+    {
+      "name": "A10 24GB",
+      "price_per_hour": 1.29,
+      "use": "common 24GB baseline",
+      "minutes_for_budget": 93.0
+    },
+    {
+      "name": "A100 40GB",
+      "price_per_hour": 1.99,
+      "use": "fast short test",
+      "minutes_for_budget": 60.3
+    }
+  ]
+}

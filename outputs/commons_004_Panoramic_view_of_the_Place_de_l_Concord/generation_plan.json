@@ -1,0 +1,142 @@
+{
+  "project": {
+    "name": "commons_004_Panoramic_view_of_the_Place_de_l_Concord",
+    "duration_sec": 6.0,
+    "fps": 12,
+    "width": 854,
+    "height": 480
+  },
+  "generation": {
+    "mode": "multi_keyframe",
+    "base_model": "wan_adapter",
+    "seed": 1000,
+    "guidance_scale": 6.0,
+    "motion_strength": 0.55,
+    "transition_smoothness": 0.75
+  },
+  "segments": [
+    {
+      "id": "seg_001",
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "duration_sec": 3.0,
+      "start_keyframe_id": "kf_001",
+      "end_keyframe_id": "kf_002",
+      "prompt": "From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Concorde, passing hundreds of carriages and busses. The beginning of the picture shows the historical church of the Madeleine in the background, the picture ending by approaching and running under the main entrance to the Paris Exposition. 100 feet. 15.00.; opening frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con; middle motion frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1000,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_001",
+          "image_path": "data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_start.jpg",
+          "start_sec": 0.0,
+          "end_sec": 0.4,
+          "prompt": "opening frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_middle.jpg",
+          "start_sec": 3.0,
+          "end_sec": 3.4,
+          "prompt": "middle motion frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_002",
+      "index": 1,
+      "start_sec": 3.0,
+      "end_sec": 5.85,
+      "duration_sec": 2.8499999999999996,
+      "start_keyframe_id": "kf_002",
+      "end_keyframe_id": "kf_003",
+      "prompt": "From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Concorde, passing hundreds of carriages and busses. The beginning of the picture shows the historical church of the Madeleine in the background, the picture ending by approaching and running under the main entrance to the Paris Exposition. 100 feet. 15.00.; middle motion frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con; ending frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1001,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_middle.jpg",
+          "start_sec": 3.0,
+          "end_sec": 3.4,
+          "prompt": "middle motion frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_end.jpg",
+          "start_sec": 5.85,
+          "end_sec": 6.0,
+          "prompt": "ending frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_003",
+      "index": 2,
+      "start_sec": 5.85,
+      "end_sec": 6.0,
+      "duration_sec": 0.15000000000000036,
+      "start_keyframe_id": "kf_003",
+      "end_keyframe_id": null,
+      "prompt": "From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Concorde, passing hundreds of carriages and busses. The beginning of the picture shows the historical church of the Madeleine in the background, the picture ending by approaching and running under the main entrance to the Paris Exposition. 100 feet. 15.00.; ending frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1002,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_end.jpg",
+          "start_sec": 5.85,
+          "end_sec": 6.0,
+          "prompt": "ending frame, From Edison films catalog- Taken from an automobile. This picture was taken during the fashionable driving hour, making a complete circle of the Place de la Con",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": null
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "kf_001: image file does not exist: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_start.jpg",
+    "kf_002: image file does not exist: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_middle.jpg",
+    "kf_003: image file does not exist: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_end.jpg",
+    "gap between keyframes: kf_001 ends at 0.4, kf_002 starts at 3.0",
+    "gap between keyframes: kf_002 ends at 3.4, kf_003 starts at 5.85"
+  ],
+  "errors": []
+}

@@ -1,0 +1,45 @@
+project:
+  name: commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9
+  duration_sec: 6.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Saturday, July 13, 2013. Time-lapse video of rain moving through the canyon during a summer thundershower. The view is from Shoshone Point on the South Rim. NPS video by M. Quinn Grand Canyon National Park offers this site for reservation by groups wishing to host a wedding, celebrate a birthday, conduct a memorial service, hold a family reunion, or any similar non-commercial event. You may learn more about it by downloading the Shoshone Point bulletin (177 kb pdf) www.nps.gov/grca/parkmgmt/upload/shoshone-pt-grca.pdf
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/commons_test/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Saturday, July 13, 2013. Time-lapse video of rain moving through the canyon during a summer thundershower. The view is from Shoshone Point on the South Rim. NPS
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/commons_test/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9_middle.jpg
+    start_sec: 3.000
+    end_sec: 3.400
+    prompt: middle motion frame, Saturday, July 13, 2013. Time-lapse video of rain moving through the canyon during a summer thundershower. The view is from Shoshone Point on the South Rim. NPS
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/commons_test/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9_end.jpg
+    start_sec: 5.850
+    end_sec: 6.000
+    prompt: ending frame, Saturday, July 13, 2013. Time-lapse video of rain moving through the canyon during a summer thundershower. The view is from Shoshone Point on the South Rim. NPS
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

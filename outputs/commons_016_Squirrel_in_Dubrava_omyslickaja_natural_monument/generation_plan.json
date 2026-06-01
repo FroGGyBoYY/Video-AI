@@ -1,0 +1,142 @@
+{
+  "project": {
+    "name": "commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument",
+    "duration_sec": 5.833,
+    "fps": 12,
+    "width": 854,
+    "height": 480
+  },
+  "generation": {
+    "mode": "multi_keyframe",
+    "base_model": "wan_adapter",
+    "seed": 1000,
+    "guidance_scale": 6.0,
+    "motion_strength": 0.55,
+    "transition_smoothness": 0.75
+  },
+  "segments": [
+    {
+      "id": "seg_001",
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 2.917,
+      "duration_sec": 2.917,
+      "start_keyframe_id": "kf_001",
+      "end_keyframe_id": "kf_002",
+      "prompt": "Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus; opening frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus; middle motion frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1000,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_001",
+          "image_path": "data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_start.jpg",
+          "start_sec": 0.0,
+          "end_sec": 0.4,
+          "prompt": "opening frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_middle.jpg",
+          "start_sec": 2.917,
+          "end_sec": 3.317,
+          "prompt": "middle motion frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_002",
+      "index": 1,
+      "start_sec": 2.917,
+      "end_sec": 5.683,
+      "duration_sec": 2.766,
+      "start_keyframe_id": "kf_002",
+      "end_keyframe_id": "kf_003",
+      "prompt": "Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus; middle motion frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus; ending frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1001,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_middle.jpg",
+          "start_sec": 2.917,
+          "end_sec": 3.317,
+          "prompt": "middle motion frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_end.jpg",
+          "start_sec": 5.683,
+          "end_sec": 5.833,
+          "prompt": "ending frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_003",
+      "index": 2,
+      "start_sec": 5.683,
+      "end_sec": 5.833,
+      "duration_sec": 0.15000000000000036,
+      "start_keyframe_id": "kf_003",
+      "end_keyframe_id": null,
+      "prompt": "Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus; ending frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1002,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_end.jpg",
+          "start_sec": 5.683,
+          "end_sec": 5.833,
+          "prompt": "ending frame, Squirrel in Dubrava \u0160\u010domyslickaja natural monument. Minsk district, Belarus",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": null
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "kf_001: image file does not exist: data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_start.jpg",
+    "kf_002: image file does not exist: data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_middle.jpg",
+    "kf_003: image file does not exist: data/keyframes/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument_end.jpg",
+    "gap between keyframes: kf_001 ends at 0.4, kf_002 starts at 2.917",
+    "gap between keyframes: kf_002 ends at 3.317, kf_003 starts at 5.683"
+  ],
+  "errors": []
+}

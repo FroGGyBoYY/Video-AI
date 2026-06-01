@@ -1,0 +1,41 @@
+training:
+  mode: lora
+  base_model: wan_adapter
+  train_manifest: data/manifests/train_curated.jsonl
+  val_manifest: data/manifests/val_curated.jsonl
+  output_dir: experiments/lora_test
+  max_steps: 100
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 0.000001
+  precision: bf16
+  seed: 12345
+  save_every_steps: 25
+  validate_every_steps: 25
+  freeze:
+    - video_vae
+    - text_encoder
+  trainable:
+    - denoiser_lora
+
+lora:
+  rank: 16
+  alpha: 16.0
+  dropout: 0.0
+  target_modules:
+    - q
+    - k
+    - v
+    - o
+
+data:
+  clip_duration_sec: 6
+  fps: 12
+  resolution: 854x480
+  keyframes_per_sample: 3
+  task: multi_keyframe_text_to_video
+
+hardware:
+  local_mode: dry_run_only
+  recommended_gpu_vram_gb: 24
+  min_free_disk_gb: 100

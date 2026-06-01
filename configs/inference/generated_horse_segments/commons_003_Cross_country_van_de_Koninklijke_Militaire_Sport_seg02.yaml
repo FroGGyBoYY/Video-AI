@@ -1,0 +1,45 @@
+project:
+  name: commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02
+  duration_sec: 6.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Sports Club). There are a lot of falls and it is a rough race. - several shots of horses jumping over a fence near a farm, 10"- several attempts and jumps across a ditch, also some failures, 31"- downhill on a steep slope, 13"- close up of teh winner(?), lieutenant Hollert, 8".
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/horse_segments/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/horse_segments/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02_middle.jpg
+    start_sec: 3.000
+    end_sec: 3.400
+    prompt: middle motion frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/horse_segments/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02_end.jpg
+    start_sec: 5.850
+    end_sec: 6.000
+    prompt: ending frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

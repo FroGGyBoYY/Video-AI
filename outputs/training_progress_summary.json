@@ -1,0 +1,16 @@
+{
+  "status": "observed",
+  "experiment_dir": "experiments/lora_test",
+  "metrics_path": "experiments/lora_test/training_metrics.jsonl",
+  "chart_path": "outputs/training_loss_curve.svg",
+  "metric_rows": 21,
+  "first_step": 0,
+  "latest_step": 100,
+  "first_train_loss": 1.1,
+  "latest_train_loss": 0.333169,
+  "best_train_loss": 0.333169,
+  "latest_val_loss": 0.389822,
+  "checkpoints": 4,
+  "samples": 4,
+  "warnings": []
+}

@@ -1,0 +1,142 @@
+{
+  "project": {
+    "name": "commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale",
+    "duration_sec": 6.0,
+    "fps": 12,
+    "width": 854,
+    "height": 480
+  },
+  "generation": {
+    "mode": "multi_keyframe",
+    "base_model": "wan_adapter",
+    "seed": 1000,
+    "guidance_scale": 6.0,
+    "motion_strength": 0.55,
+    "transition_smoothness": 0.75
+  },
+  "segments": [
+    {
+      "id": "seg_001",
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "duration_sec": 3.0,
+      "start_keyframe_id": "kf_001",
+      "end_keyframe_id": "kf_002",
+      "prompt": "Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for everyone with a range of trails for walking, mountain biking, running, orienteering and horse-riding. The visitor centre, run by us at Natural Resources Wales also boasts a caf\u00e9, play areas for children and a shop which specialises in local and unique products and souvenirs. If this isn\u2019t appealing enough then there is the spectacular sight of up to a 150 ravenous Red Kites coming in to feed by the lake. Whatever your interest or ability, Bwlch Nant yr Arian will give you a chance to enjoy the outdoors and the best that nature offers.; opening frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve; middle motion frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1000,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_001",
+          "image_path": "data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_start.jpg",
+          "start_sec": 0.0,
+          "end_sec": 0.4,
+          "prompt": "opening frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_middle.jpg",
+          "start_sec": 3.0,
+          "end_sec": 3.4,
+          "prompt": "middle motion frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_002",
+      "index": 1,
+      "start_sec": 3.0,
+      "end_sec": 5.85,
+      "duration_sec": 2.8499999999999996,
+      "start_keyframe_id": "kf_002",
+      "end_keyframe_id": "kf_003",
+      "prompt": "Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for everyone with a range of trails for walking, mountain biking, running, orienteering and horse-riding. The visitor centre, run by us at Natural Resources Wales also boasts a caf\u00e9, play areas for children and a shop which specialises in local and unique products and souvenirs. If this isn\u2019t appealing enough then there is the spectacular sight of up to a 150 ravenous Red Kites coming in to feed by the lake. Whatever your interest or ability, Bwlch Nant yr Arian will give you a chance to enjoy the outdoors and the best that nature offers.; middle motion frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve; ending frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1001,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_middle.jpg",
+          "start_sec": 3.0,
+          "end_sec": 3.4,
+          "prompt": "middle motion frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_end.jpg",
+          "start_sec": 5.85,
+          "end_sec": 6.0,
+          "prompt": "ending frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_003",
+      "index": 2,
+      "start_sec": 5.85,
+      "end_sec": 6.0,
+      "duration_sec": 0.15000000000000036,
+      "start_keyframe_id": "kf_003",
+      "end_keyframe_id": null,
+      "prompt": "Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for everyone with a range of trails for walking, mountain biking, running, orienteering and horse-riding. The visitor centre, run by us at Natural Resources Wales also boasts a caf\u00e9, play areas for children and a shop which specialises in local and unique products and souvenirs. If this isn\u2019t appealing enough then there is the spectacular sight of up to a 150 ravenous Red Kites coming in to feed by the lake. Whatever your interest or ability, Bwlch Nant yr Arian will give you a chance to enjoy the outdoors and the best that nature offers.; ending frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1002,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_end.jpg",
+          "start_sec": 5.85,
+          "end_sec": 6.0,
+          "prompt": "ending frame, Video by Natural Resources Wales / Cyfoeth Naturiol Cymru Published on 14 Nov 2016 Text- The award winning visitor centre near Aberystwyth has something for eve",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": null
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "kf_001: image file does not exist: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_start.jpg",
+    "kf_002: image file does not exist: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_middle.jpg",
+    "kf_003: image file does not exist: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_end.jpg",
+    "gap between keyframes: kf_001 ends at 0.4, kf_002 starts at 3.0",
+    "gap between keyframes: kf_002 ends at 3.4, kf_003 starts at 5.85"
+  ],
+  "errors": []
+}

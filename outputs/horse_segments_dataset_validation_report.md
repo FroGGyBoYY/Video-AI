@@ -1,0 +1,196 @@
+# Dataset Validation Report
+
+## Summary
+- Prepared items: 36
+- Total clip duration: 214.75s
+- Total clip size: 13.88 MB
+- Errors: 0
+- Warnings: 0
+
+## Licenses
+- CC BY 3.0: 9
+- CC BY-SA 3.0: 3
+- CC BY-SA 3.0 nl: 12
+- Public domain: 12
+
+## Items
+- commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg01
+  - Clip: data/clips/horse_segments/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg02
+  - Clip: data/clips/horse_segments/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03
+  - Clip: data/clips/horse_segments/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03.mp4
+  - Duration: 5.667s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_002_Bits_and_Pieces_BP84_With_coach_and_horses_throu_seg01
+  - Clip: data/clips/horse_segments/commons_002_Bits_and_Pieces_BP84_With_coach_and_horses_throu_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_002_Bits_and_Pieces_BP84_With_coach_and_horses_throu_seg02
+  - Clip: data/clips/horse_segments/commons_002_Bits_and_Pieces_BP84_With_coach_and_horses_throu_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_002_Bits_and_Pieces_BP84_With_coach_and_horses_throu_seg03
+  - Clip: data/clips/horse_segments/commons_002_Bits_and_Pieces_BP84_With_coach_and_horses_throu_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg01
+  - Clip: data/clips/horse_segments/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02
+  - Clip: data/clips/horse_segments/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg03
+  - Clip: data/clips/horse_segments/commons_003_Cross_country_van_de_Koninklijke_Militaire_Sport_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01
+  - Clip: data/clips/horse_segments/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg02
+  - Clip: data/clips/horse_segments/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg03
+  - Clip: data/clips/horse_segments/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_005_Nationale_Military_met_cross_en_steeplechase_525_seg01
+  - Clip: data/clips/horse_segments/commons_005_Nationale_Military_met_cross_en_steeplechase_525_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_005_Nationale_Military_met_cross_en_steeplechase_525_seg02
+  - Clip: data/clips/horse_segments/commons_005_Nationale_Military_met_cross_en_steeplechase_525_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_005_Nationale_Military_met_cross_en_steeplechase_525_seg03
+  - Clip: data/clips/horse_segments/commons_005_Nationale_Military_met_cross_en_steeplechase_525_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_006_Dominance_hierarchy_in_a_herd_of_horses_seg01
+  - Clip: data/clips/horse_segments/commons_006_Dominance_hierarchy_in_a_herd_of_horses_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_006_Dominance_hierarchy_in_a_herd_of_horses_seg02
+  - Clip: data/clips/horse_segments/commons_006_Dominance_hierarchy_in_a_herd_of_horses_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_006_Dominance_hierarchy_in_a_herd_of_horses_seg03
+  - Clip: data/clips/horse_segments/commons_006_Dominance_hierarchy_in_a_herd_of_horses_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_007_Californ1913_1_seg01
+  - Clip: data/clips/horse_segments/commons_007_Californ1913_1_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_007_Californ1913_1_seg02
+  - Clip: data/clips/horse_segments/commons_007_Californ1913_1_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_007_Californ1913_1_seg03
+  - Clip: data/clips/horse_segments/commons_007_Californ1913_1_seg03.mp4
+  - Duration: 5.5s
+  - Keyframes: 3
+  - License: Public domain
+- commons_008_Pre_Race_Horse_Parade_seg01
+  - Clip: data/clips/horse_segments/commons_008_Pre_Race_Horse_Parade_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0
+- commons_008_Pre_Race_Horse_Parade_seg02
+  - Clip: data/clips/horse_segments/commons_008_Pre_Race_Horse_Parade_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0
+- commons_008_Pre_Race_Horse_Parade_seg03
+  - Clip: data/clips/horse_segments/commons_008_Pre_Race_Horse_Parade_seg03.mp4
+  - Duration: 5.917s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0
+- commons_009_Justify_in_starting_gate_for_2018_Kentucky_Derby_seg01
+  - Clip: data/clips/horse_segments/commons_009_Justify_in_starting_gate_for_2018_Kentucky_Derby_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_009_Justify_in_starting_gate_for_2018_Kentucky_Derby_seg02
+  - Clip: data/clips/horse_segments/commons_009_Justify_in_starting_gate_for_2018_Kentucky_Derby_seg02.mp4
+  - Duration: 5.75s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_009_Justify_in_starting_gate_for_2018_Kentucky_Derby_seg03
+  - Clip: data/clips/horse_segments/commons_009_Justify_in_starting_gate_for_2018_Kentucky_Derby_seg03.mp4
+  - Duration: 5.917s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_010_HARDDRAVERIJEN_PGM4011585_seg01
+  - Clip: data/clips/horse_segments/commons_010_HARDDRAVERIJEN_PGM4011585_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_010_HARDDRAVERIJEN_PGM4011585_seg02
+  - Clip: data/clips/horse_segments/commons_010_HARDDRAVERIJEN_PGM4011585_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_010_HARDDRAVERIJEN_PGM4011585_seg03
+  - Clip: data/clips/horse_segments/commons_010_HARDDRAVERIJEN_PGM4011585_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_011_HARDDRAVERIJEN_OP_MEREVELD_PGM4011592_seg01
+  - Clip: data/clips/horse_segments/commons_011_HARDDRAVERIJEN_OP_MEREVELD_PGM4011592_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_011_HARDDRAVERIJEN_OP_MEREVELD_PGM4011592_seg02
+  - Clip: data/clips/horse_segments/commons_011_HARDDRAVERIJEN_OP_MEREVELD_PGM4011592_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_011_HARDDRAVERIJEN_OP_MEREVELD_PGM4011592_seg03
+  - Clip: data/clips/horse_segments/commons_011_HARDDRAVERIJEN_OP_MEREVELD_PGM4011592_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_012_Sport_paardenrennen_Weeknummer_46_29_Open_Beelde_seg01
+  - Clip: data/clips/horse_segments/commons_012_Sport_paardenrennen_Weeknummer_46_29_Open_Beelde_seg01.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_012_Sport_paardenrennen_Weeknummer_46_29_Open_Beelde_seg02
+  - Clip: data/clips/horse_segments/commons_012_Sport_paardenrennen_Weeknummer_46_29_Open_Beelde_seg02.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_012_Sport_paardenrennen_Weeknummer_46_29_Open_Beelde_seg03
+  - Clip: data/clips/horse_segments/commons_012_Sport_paardenrennen_Weeknummer_46_29_Open_Beelde_seg03.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl

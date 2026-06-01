@@ -1,0 +1,45 @@
+project:
+  name: commons_025_Natural_landscape_Himachal_Pradesh
+  duration_sec: 6.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  This video captures a rural Himalayan landscape from Suchain village in the Sainj Valley, located in the Kullu district of Himachal Pradesh, India. The scene includes apple trees, cultivated agricultural fields, surrounding vegetation, and forest-covered Himalayan mountains. The audio features chirping sounds of birds along with other natural ambient sounds, reflecting the calm rural environment and agrarian landscape characteristic of the region.
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/commons_test/commons_025_Natural_landscape_Himachal_Pradesh/commons_025_Natural_landscape_Himachal_Pradesh_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, This video captures a rural Himalayan landscape from Suchain village in the Sainj Valley, located in the Kullu district of Himachal Pradesh, India. The scene in
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/commons_test/commons_025_Natural_landscape_Himachal_Pradesh/commons_025_Natural_landscape_Himachal_Pradesh_middle.jpg
+    start_sec: 3.000
+    end_sec: 3.400
+    prompt: middle motion frame, This video captures a rural Himalayan landscape from Suchain village in the Sainj Valley, located in the Kullu district of Himachal Pradesh, India. The scene in
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/commons_test/commons_025_Natural_landscape_Himachal_Pradesh/commons_025_Natural_landscape_Himachal_Pradesh_end.jpg
+    start_sec: 5.850
+    end_sec: 6.000
+    prompt: ending frame, This video captures a rural Himalayan landscape from Suchain village in the Sainj Valley, located in the Kullu district of Himachal Pradesh, India. The scene in
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

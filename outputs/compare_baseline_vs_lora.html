@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baseline vs LoRA Experiments</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Arial, sans-serif;
+      background: #101214;
+      color: #f2f4f5;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 20px;
+      color: #bcc4ca;
+      line-height: 1.45;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .panel {
+      border: 1px solid #2b3238;
+      border-radius: 8px;
+      background: #171b1f;
+      overflow: hidden;
+    }
+
+    .panel h2 {
+      margin: 0;
+      padding: 12px 14px;
+      font-size: 16px;
+      font-weight: 700;
+      border-bottom: 1px solid #2b3238;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      background: #050607;
+    }
+
+    .note {
+      margin-top: 18px;
+      font-size: 14px;
+      color: #9ea8af;
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Baseline vs LoRA Experiments</h1>
+  <p>Same prompt, seed, resolution, frame count, and sampler settings. This compares the base Wan 1.3B model against our small LoRA checkpoints.</p>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>Base model, no LoRA</h2>
+      <video src="runpod_inference_base_no_lora/prompt-0001-base-no-lora.mp4" controls loop muted></video>
+    </section>
+
+    <section class="panel">
+      <h2>Base model + LoRA 20 steps</h2>
+      <video src="runpod_inference_lora_20steps/prompt-0001-lora-20steps.mp4" controls loop muted></video>
+    </section>
+
+    <section class="panel">
+      <h2>Base model + LoRA 100 steps</h2>
+      <video src="runpod_inference_lora_100steps/prompt-0001-lora-100steps.mp4" controls loop muted></video>
+    </section>
+
+    <section class="panel">
+      <h2>Horse-only LoRA 300 steps</h2>
+      <video src="runpod_inference_lora_horse_300steps/prompt-0001-lora-horse-300steps.mp4" controls loop muted></video>
+    </section>
+
+    <section class="panel">
+      <h2>Horse wide-dataset LoRA 600 steps</h2>
+      <video src="runpod_inference_lora_horse_wide_600steps/prompt-0001-lora-horse-wide-600steps.mp4" controls loop muted></video>
+    </section>
+
+    <section class="panel">
+      <h2>Horse segment-dataset LoRA 1000 steps</h2>
+      <video src="runpod_inference_lora_horse_segments_1000steps/prompt-0001-lora-horse-segments-1000steps.mp4" controls loop muted></video>
+    </section>
+  </div>
+
+  <p class="note">These are still tiny budget runs. The main win is that training, checkpoint saving, LoRA loading, inference, local review, and checkpoint transfer now work end to end.</p>
+</body>
+</html>

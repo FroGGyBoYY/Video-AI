@@ -1,0 +1,43 @@
+{
+  "status": "ok",
+  "config_path": "configs/training/lora_test.yaml",
+  "experiment": {
+    "mode": "lora",
+    "base_model": "wan_adapter",
+    "output_dir": "experiments/lora_test",
+    "precision": "bf16",
+    "learning_rate": 1e-06,
+    "max_steps": 100,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 4,
+    "micro_batches_per_epoch": 22,
+    "optimizer_steps_per_epoch": 6,
+    "planned_epochs": 17
+  },
+  "lora": {
+    "rank": 16,
+    "alpha": 16.0,
+    "dropout": 0.0,
+    "target_modules": [
+      "q",
+      "k",
+      "v",
+      "o"
+    ]
+  },
+  "data": {
+    "train_examples": 22,
+    "val_examples": 5,
+    "train_manifest": "data/manifests/train_curated.jsonl",
+    "val_manifest": "data/manifests/val_curated.jsonl"
+  },
+  "errors": [],
+  "next_real_training_boundary": [
+    "install CUDA PyTorch on a GPU machine",
+    "download/attach base model checkpoints",
+    "encode videos to VAE latents",
+    "train LoRA modules on denoiser attention layers",
+    "validate with fixed timeline/keyframe prompts"
+  ]
+}

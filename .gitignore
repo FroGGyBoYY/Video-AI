@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Large external repositories and model weights
+external_repos/
+checkpoints/
+models/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Bundles and archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Large local datasets
+data/raw_videos/
+data/clips/
+data/keyframes/
+data/local_videos/
+
+# Runtime noise
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Keep small generated demos/reports in outputs, but ignore future heavy bundles.
+outputs/**/*.tar.gz
+outputs/**/*.zip

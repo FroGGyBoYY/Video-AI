@@ -1,0 +1,45 @@
+project:
+  name: commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument
+  duration_sec: 5.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Squirrel in Dubrava Ščomyslickaja natural monument. Minsk district, Belarus
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/commons_test/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Squirrel in Dubrava Ščomyslickaja natural monument. Minsk district, Belarus
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/commons_test/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument_middle.jpg
+    start_sec: 2.500
+    end_sec: 2.900
+    prompt: middle motion frame, Squirrel in Dubrava Ščomyslickaja natural monument. Minsk district, Belarus
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/commons_test/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument_end.jpg
+    start_sec: 4.850
+    end_sec: 5.000
+    prompt: ending frame, Squirrel in Dubrava Ščomyslickaja natural monument. Minsk district, Belarus
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

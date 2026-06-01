@@ -1,0 +1,156 @@
+# Dataset Validation Report
+
+## Summary
+- Prepared items: 27
+- Total clip duration: 157.67s
+- Total clip size: 6.63 MB
+- Errors: 0
+- Warnings: 0
+
+## Licenses
+- CC BY 2.0: 2
+- CC BY 3.0: 3
+- CC BY 4.0: 3
+- CC BY-SA 2.0: 2
+- CC BY-SA 3.0: 2
+- CC BY-SA 3.0 nl: 3
+- CC BY-SA 4.0: 6
+- Public Domain: 1
+- Public domain: 5
+
+## Items
+- commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale
+  - Clip: data/clips/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 4.0
+- commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B
+  - Clip: data/clips/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_004_Panoramic_view_of_the_Place_de_l_Concord
+  - Clip: data/clips/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu
+  - Clip: data/clips/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport
+  - Clip: data/clips/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_007_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby
+  - Clip: data/clips/commons_test/commons_007_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_008_Nationale_Military_met_cross_en_steeplechase_525
+  - Clip: data/clips/commons_test/commons_008_Nationale_Military_met_cross_en_steeplechase_525.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0 nl
+- commons_009_Dominance_hierarchy_in_a_herd_of_horses
+  - Clip: data/clips/commons_test/commons_009_Dominance_hierarchy_in_a_herd_of_horses.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_010_Homeplace_MP457
+  - Clip: data/clips/commons_test/commons_010_Homeplace_MP457.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 3.0
+- commons_011_Despotis1946_edit
+  - Clip: data/clips/commons_test/commons_011_Despotis1946_edit.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public Domain
+- commons_012_Moon_over_Joshua_Tree_National_Park_30549457916
+  - Clip: data/clips/commons_test/commons_012_Moon_over_Joshua_Tree_National_Park_30549457916.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_013_Krka_Waterfalls_National_Park_in_2023
+  - Clip: data/clips/commons_test/commons_013_Krka_Waterfalls_National_Park_in_2023.mp4
+  - Duration: 5.917s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0
+- commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument
+  - Clip: data/clips/commons_test/commons_014_Squirrel_in_Dubrava_omyslickaja_natural_monument.mp4
+  - Duration: 5.0s
+  - Keyframes: 3
+  - License: CC BY-SA 4.0
+- commons_015_Mount_Rainier_National_Park_NPS_Official_YouTube
+  - Clip: data/clips/commons_test/commons_015_Mount_Rainier_National_Park_NPS_Official_YouTube.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument
+  - Clip: data/clips/commons_test/commons_016_Squirrel_in_Dubrava_omyslickaja_natural_monument.mp4
+  - Duration: 5.833s
+  - Keyframes: 3
+  - License: CC BY-SA 4.0
+- commons_017_Aramides_cajanea_at_Henri_Pittier_national_park_
+  - Clip: data/clips/commons_test/commons_017_Aramides_cajanea_at_Henri_Pittier_national_park_.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 4.0
+- commons_018_Drone_video_shot_of_Kakum_National_Park_1
+  - Clip: data/clips/commons_test/commons_018_Drone_video_shot_of_Kakum_National_Park_1.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 4.0
+- commons_019_Ao_Phang_Nga_National_Park_P1120267
+  - Clip: data/clips/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267.mp4
+  - Duration: 3.0s
+  - Keyframes: 3
+  - License: CC BY-SA 3.0
+- commons_020_Emberizoides_herbicola_Piraju_Brasil_nature_rese
+  - Clip: data/clips/commons_test/commons_020_Emberizoides_herbicola_Piraju_Brasil_nature_rese.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 2.0
+- commons_021_Joshua_Tree_National_Park_27327156848
+  - Clip: data/clips/commons_test/commons_021_Joshua_Tree_National_Park_27327156848.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 2.0
+- commons_023_Emberizoides_herbicola_Piraju_Brasil_nature_rese
+  - Clip: data/clips/commons_test/commons_023_Emberizoides_herbicola_Piraju_Brasil_nature_rese.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 2.0
+- commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns
+  - Clip: data/clips/commons_test/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 4.0
+- commons_025_Natural_landscape_Himachal_Pradesh
+  - Clip: data/clips/commons_test/commons_025_Natural_landscape_Himachal_Pradesh.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 4.0
+- commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9
+  - Clip: data/clips/commons_test/commons_026_Rain_Moving_Through_Grand_Canyon_National_Park_9.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: Public domain
+- commons_027_Zyon_National_Park_vid_o2016
+  - Clip: data/clips/commons_test/commons_027_Zyon_National_Park_vid_o2016.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY-SA 4.0
+- commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw
+  - Clip: data/clips/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw.mp4
+  - Duration: 5.917s
+  - Keyframes: 3
+  - License: CC BY 2.0
+- commons_029_Expanding_Llennyrch_Nature_Reserve
+  - Clip: data/clips/commons_test/commons_029_Expanding_Llennyrch_Nature_Reserve.mp4
+  - Duration: 6.0s
+  - Keyframes: 3
+  - License: CC BY 4.0

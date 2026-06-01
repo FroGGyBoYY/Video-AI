@@ -1,0 +1,45 @@
+project:
+  name: commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns
+  duration_sec: 6.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  A view of Bui National Park from the top of Sunshine Mountain in the park
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/commons_test/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, A view of Bui National Park from the top of Sunshine Mountain in the park
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/commons_test/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns_middle.jpg
+    start_sec: 3.000
+    end_sec: 3.400
+    prompt: middle motion frame, A view of Bui National Park from the top of Sunshine Mountain in the park
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/commons_test/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns/commons_024_A_view_of_Bui_National_Park_from_the_top_of_Suns_end.jpg
+    start_sec: 5.850
+    end_sec: 6.000
+    prompt: ending frame, A view of Bui National Park from the top of Sunshine Mountain in the park
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

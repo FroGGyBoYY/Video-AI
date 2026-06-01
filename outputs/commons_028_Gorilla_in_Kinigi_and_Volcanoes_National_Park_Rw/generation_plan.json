@@ -1,0 +1,142 @@
+{
+  "project": {
+    "name": "commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw",
+    "duration_sec": 5.917,
+    "fps": 12,
+    "width": 854,
+    "height": 480
+  },
+  "generation": {
+    "mode": "multi_keyframe",
+    "base_model": "wan_adapter",
+    "seed": 1000,
+    "guidance_scale": 6.0,
+    "motion_strength": 0.55,
+    "transition_smoothness": 0.75
+  },
+  "segments": [
+    {
+      "id": "seg_001",
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 2.958,
+      "duration_sec": 2.958,
+      "start_keyframe_id": "kf_001",
+      "end_keyframe_id": "kf_002",
+      "prompt": "Gorilla in Kinigi and Volcanoes National Park, Rwanda; opening frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda; middle motion frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1000,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_001",
+          "image_path": "data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_start.jpg",
+          "start_sec": 0.0,
+          "end_sec": 0.4,
+          "prompt": "opening frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_middle.jpg",
+          "start_sec": 2.958,
+          "end_sec": 3.358,
+          "prompt": "middle motion frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_002",
+      "index": 1,
+      "start_sec": 2.958,
+      "end_sec": 5.767,
+      "duration_sec": 2.809,
+      "start_keyframe_id": "kf_002",
+      "end_keyframe_id": "kf_003",
+      "prompt": "Gorilla in Kinigi and Volcanoes National Park, Rwanda; middle motion frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda; ending frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1001,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_middle.jpg",
+          "start_sec": 2.958,
+          "end_sec": 3.358,
+          "prompt": "middle motion frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_end.jpg",
+          "start_sec": 5.767,
+          "end_sec": 5.917,
+          "prompt": "ending frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_003",
+      "index": 2,
+      "start_sec": 5.767,
+      "end_sec": 5.917,
+      "duration_sec": 0.14999999999999947,
+      "start_keyframe_id": "kf_003",
+      "end_keyframe_id": null,
+      "prompt": "Gorilla in Kinigi and Volcanoes National Park, Rwanda; ending frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1002,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_end.jpg",
+          "start_sec": 5.767,
+          "end_sec": 5.917,
+          "prompt": "ending frame, Gorilla in Kinigi and Volcanoes National Park, Rwanda",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": null
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "kf_001: image file does not exist: data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_start.jpg",
+    "kf_002: image file does not exist: data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_middle.jpg",
+    "kf_003: image file does not exist: data/keyframes/commons_test/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw/commons_028_Gorilla_in_Kinigi_and_Volcanoes_National_Park_Rw_end.jpg",
+    "gap between keyframes: kf_001 ends at 0.4, kf_002 starts at 2.958",
+    "gap between keyframes: kf_002 ends at 3.358, kf_003 starts at 5.767"
+  ],
+  "errors": []
+}

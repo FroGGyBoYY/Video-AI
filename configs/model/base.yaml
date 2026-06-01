@@ -1,0 +1,12 @@
+model:
+  name: original_multi_keyframe_director
+  text_encoder: abstract_text_encoder
+  video_vae: abstract_video_vae
+  denoiser: abstract_dit
+  scheduler: abstract_flow_scheduler
+  conditioning_builder: plan_conditioning_builder
+
+timeline:
+  segment_policy: keyframe_anchor
+  allow_missing_keyframe_files: true
+

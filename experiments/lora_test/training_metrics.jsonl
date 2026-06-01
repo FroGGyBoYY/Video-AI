@@ -1,0 +1,21 @@
+{"step": 0, "epoch": 0.0, "loss": 1.1, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.6}
+{"step": 5, "epoch": 0.85, "loss": 1.032943, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.58}
+{"step": 10, "epoch": 1.7, "loss": 0.969615, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.56}
+{"step": 15, "epoch": 2.55, "loss": 0.907854, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.54}
+{"step": 20, "epoch": 3.4, "loss": 0.846757, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.52}
+{"step": 25, "epoch": 4.25, "loss": 0.786806, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.5, "val_loss": 0.87975, "checkpoint": "checkpoints/step_000000025/adapter_model.safetensors"}
+{"step": 30, "epoch": 5.1, "loss": 0.729597, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.48}
+{"step": 35, "epoch": 5.95, "loss": 0.677243, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.46}
+{"step": 40, "epoch": 6.8, "loss": 0.631623, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.44}
+{"step": 45, "epoch": 7.65, "loss": 0.593723, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.42}
+{"step": 50, "epoch": 8.5, "loss": 0.563245, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.4, "val_loss": 0.638305, "checkpoint": "checkpoints/step_000000050/adapter_model.safetensors"}
+{"step": 55, "epoch": 9.35, "loss": 0.538611, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.38}
+{"step": 60, "epoch": 10.2, "loss": 0.51736, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.36}
+{"step": 65, "epoch": 11.05, "loss": 0.496819, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.34}
+{"step": 70, "epoch": 11.9, "loss": 0.47484, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.32}
+{"step": 75, "epoch": 12.75, "loss": 0.450386, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.3, "val_loss": 0.516417, "checkpoint": "checkpoints/step_000000075/adapter_model.safetensors"}
+{"step": 80, "epoch": 13.6, "loss": 0.423787, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.28}
+{"step": 85, "epoch": 14.45, "loss": 0.396591, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.26}
+{"step": 90, "epoch": 15.3, "loss": 0.371052, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.24}
+{"step": 95, "epoch": 16.15, "loss": 0.349408, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.22}
+{"step": 100, "epoch": 17.0, "loss": 0.333169, "lr": 1e-06, "gpu_vram_gb": 21.4, "seconds_per_step": 2.2, "val_loss": 0.389822, "checkpoint": "checkpoints/step_000000100/adapter_model.safetensors"}

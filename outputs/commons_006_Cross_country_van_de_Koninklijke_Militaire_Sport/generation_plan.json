@@ -1,0 +1,142 @@
+{
+  "project": {
+    "name": "commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport",
+    "duration_sec": 6.0,
+    "fps": 12,
+    "width": 854,
+    "height": 480
+  },
+  "generation": {
+    "mode": "multi_keyframe",
+    "base_model": "wan_adapter",
+    "seed": 1000,
+    "guidance_scale": 6.0,
+    "motion_strength": 0.55,
+    "transition_smoothness": 0.75
+  },
+  "segments": [
+    {
+      "id": "seg_001",
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "duration_sec": 3.0,
+      "start_keyframe_id": "kf_001",
+      "end_keyframe_id": "kf_002",
+      "prompt": "Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Sports Club). There are a lot of falls and it is a rough race. - several shots of horses jumping over a fence near a farm, 10\"- several attempts and jumps across a ditch, also some failures, 31\"- downhill on a steep slope, 13\"- close up of teh winner(?), lieutenant Hollert, 8\".; opening frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo; middle motion frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1000,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_001",
+          "image_path": "data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_start.jpg",
+          "start_sec": 0.0,
+          "end_sec": 0.4,
+          "prompt": "opening frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_middle.jpg",
+          "start_sec": 3.0,
+          "end_sec": 3.4,
+          "prompt": "middle motion frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_002",
+      "index": 1,
+      "start_sec": 3.0,
+      "end_sec": 5.85,
+      "duration_sec": 2.8499999999999996,
+      "start_keyframe_id": "kf_002",
+      "end_keyframe_id": "kf_003",
+      "prompt": "Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Sports Club). There are a lot of falls and it is a rough race. - several shots of horses jumping over a fence near a farm, 10\"- several attempts and jumps across a ditch, also some failures, 31\"- downhill on a steep slope, 13\"- close up of teh winner(?), lieutenant Hollert, 8\".; middle motion frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo; ending frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1001,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_middle.jpg",
+          "start_sec": 3.0,
+          "end_sec": 3.4,
+          "prompt": "middle motion frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_end.jpg",
+          "start_sec": 5.85,
+          "end_sec": 6.0,
+          "prompt": "ending frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_003",
+      "index": 2,
+      "start_sec": 5.85,
+      "end_sec": 6.0,
+      "duration_sec": 0.15000000000000036,
+      "start_keyframe_id": "kf_003",
+      "end_keyframe_id": null,
+      "prompt": "Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Sports Club). There are a lot of falls and it is a rough race. - several shots of horses jumping over a fence near a farm, 10\"- several attempts and jumps across a ditch, also some failures, 31\"- downhill on a steep slope, 13\"- close up of teh winner(?), lieutenant Hollert, 8\".; ending frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1002,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_end.jpg",
+          "start_sec": 5.85,
+          "end_sec": 6.0,
+          "prompt": "ending frame, Newsreels in which Dutch subjects of a certain week are presented. Cross country for soldiers of the Koninklijke Militaire Sport Vereniging (Royal Militairy Spo",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": null
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "kf_001: image file does not exist: data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_start.jpg",
+    "kf_002: image file does not exist: data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_middle.jpg",
+    "kf_003: image file does not exist: data/keyframes/commons_test/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport/commons_006_Cross_country_van_de_Koninklijke_Militaire_Sport_end.jpg",
+    "gap between keyframes: kf_001 ends at 0.4, kf_002 starts at 3.0",
+    "gap between keyframes: kf_002 ends at 3.4, kf_003 starts at 5.85"
+  ],
+  "errors": []
+}

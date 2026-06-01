@@ -1,0 +1,45 @@
+project:
+  name: commons_013_Krka_Waterfalls_National_Park_in_2023
+  duration_sec: 5.917
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Krka National Park Video Wasserfall
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/commons_test/commons_013_Krka_Waterfalls_National_Park_in_2023/commons_013_Krka_Waterfalls_National_Park_in_2023_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Krka National Park Video Wasserfall
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/commons_test/commons_013_Krka_Waterfalls_National_Park_in_2023/commons_013_Krka_Waterfalls_National_Park_in_2023_middle.jpg
+    start_sec: 2.958
+    end_sec: 3.358
+    prompt: middle motion frame, Krka National Park Video Wasserfall
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/commons_test/commons_013_Krka_Waterfalls_National_Park_in_2023/commons_013_Krka_Waterfalls_National_Park_in_2023_end.jpg
+    start_sec: 5.767
+    end_sec: 5.917
+    prompt: ending frame, Krka National Park Video Wasserfall
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

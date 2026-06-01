@@ -1,0 +1,48 @@
+project:
+  name: horse_test
+  duration_sec: 6
+  fps: 24
+  width: 1280
+  height: 720
+
+global_prompt: >
+  cinematic realistic horse running through a green valley,
+  smooth camera movement, golden hour, natural motion
+
+negative_prompt: >
+  distorted horse, extra legs, flickering, broken anatomy,
+  unstable background, low quality
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/horse_001.png
+    start_sec: 0.0
+    end_sec: 1.0
+    prompt: horse standing calmly in a green valley
+    strength: 0.9
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/horse_002.png
+    start_sec: 2.5
+    end_sec: 3.0
+    prompt: horse starts running, side tracking camera
+    strength: 0.8
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/horse_003.png
+    start_sec: 5.0
+    end_sec: 6.0
+    prompt: horse running into sunset
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 12345
+  guidance_scale: 6.0
+  motion_strength: 0.7
+  transition_smoothness: 0.8
+

@@ -1,0 +1,45 @@
+project:
+  name: commons_009_Dominance_hierarchy_in_a_herd_of_horses
+  duration_sec: 6.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Horses ( Equus ferus caballus ) running and following one animal that is demonstrating leadership, being positioned at the top of the dominance hierarchy in the herd. Filmed in St. Charles, Illinois, USA.
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/commons_test/commons_009_Dominance_hierarchy_in_a_herd_of_horses/commons_009_Dominance_hierarchy_in_a_herd_of_horses_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Horses ( Equus ferus caballus ) running and following one animal that is demonstrating leadership, being positioned at the top of the dominance hierarchy in the
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/commons_test/commons_009_Dominance_hierarchy_in_a_herd_of_horses/commons_009_Dominance_hierarchy_in_a_herd_of_horses_middle.jpg
+    start_sec: 3.000
+    end_sec: 3.400
+    prompt: middle motion frame, Horses ( Equus ferus caballus ) running and following one animal that is demonstrating leadership, being positioned at the top of the dominance hierarchy in the
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/commons_test/commons_009_Dominance_hierarchy_in_a_herd_of_horses/commons_009_Dominance_hierarchy_in_a_herd_of_horses_end.jpg
+    start_sec: 5.850
+    end_sec: 6.000
+    prompt: ending frame, Horses ( Equus ferus caballus ) running and following one animal that is demonstrating leadership, being positioned at the top of the dominance hierarchy in the
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

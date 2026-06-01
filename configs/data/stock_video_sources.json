@@ -1,0 +1,32 @@
+{
+  "default_queries": [
+    "horse running cinematic",
+    "city street cinematic",
+    "forest walking",
+    "ocean waves",
+    "mountain landscape",
+    "person walking camera movement",
+    "drone nature landscape",
+    "waterfall slow motion"
+  ],
+  "download_limits": {
+    "max_videos": 12,
+    "max_total_mb": 500,
+    "max_video_mb": 80,
+    "min_duration_sec": 3,
+    "max_duration_sec": 20,
+    "min_free_gb": 100
+  },
+  "pexels": {
+    "env_var": "PEXELS_API_KEY",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "api_docs": "https://www.pexels.com/api/documentation/"
+  },
+  "pixabay": {
+    "env_var": "PIXABAY_API_KEY",
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "api_docs": "https://pixabay.com/api/docs/"
+  }
+}

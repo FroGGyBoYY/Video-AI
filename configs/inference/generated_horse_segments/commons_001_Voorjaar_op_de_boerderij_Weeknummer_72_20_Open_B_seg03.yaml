@@ -1,0 +1,45 @@
+project:
+  name: commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03
+  duration_sec: 5.667
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Newsreels in which Dutch subjects of a certain week are presented. вЂ“ Sheep with lambs, a horse with foal and cows running in the field for the first time after the winter.
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/horse_segments/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Newsreels in which Dutch subjects of a certain week are presented. вЂ“ Sheep with lambs, a horse with foal and cows running in the field for the first time afte
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/horse_segments/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03_middle.jpg
+    start_sec: 2.833
+    end_sec: 3.233
+    prompt: middle motion frame, Newsreels in which Dutch subjects of a certain week are presented. вЂ“ Sheep with lambs, a horse with foal and cows running in the field for the first time afte
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/horse_segments/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03/commons_001_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_seg03_end.jpg
+    start_sec: 5.517
+    end_sec: 5.667
+    prompt: ending frame, Newsreels in which Dutch subjects of a certain week are presented. вЂ“ Sheep with lambs, a horse with foal and cows running in the field for the first time afte
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75

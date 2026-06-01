@@ -1,0 +1,45 @@
+# GPU Smoke Test Report
+
+- Checks: 38
+- Errors: 0
+- Warnings: 1
+
+## Results
+- OK `python`: 3.13.5
+- WARNING `torch`: torch is not installed
+- OK `ffmpeg`: C:\Users\lizav\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+- OK `ffprobe`: C:\Users\lizav\AppData\Local\Microsoft\WinGet\Links\ffprobe.EXE
+- OK `VideoTuna rows`: 22
+- OK `VideoTuna video 1`: 854x480, fps=12/1, duration=6.000000
+- OK `VideoTuna keyframe_start 1`: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_start.jpg
+- OK `VideoTuna keyframe_middle 1`: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_middle.jpg
+- OK `VideoTuna keyframe_end 1`: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_end.jpg
+- OK `VideoTuna video 2`: 586x480, fps=12/1, duration=6.000000
+- OK `VideoTuna keyframe_start 2`: data/keyframes/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_start.jpg
+- OK `VideoTuna keyframe_middle 2`: data/keyframes/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_middle.jpg
+- OK `VideoTuna keyframe_end 2`: data/keyframes/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_end.jpg
+- OK `VideoTuna video 3`: 640x480, fps=12/1, duration=6.000000
+- OK `VideoTuna keyframe_start 3`: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_start.jpg
+- OK `VideoTuna keyframe_middle 3`: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_middle.jpg
+- OK `VideoTuna keyframe_end 3`: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_end.jpg
+- OK `VideoTuna video 4`: 600x480, fps=12/1, duration=6.000000
+- OK `VideoTuna keyframe_start 4`: data/keyframes/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu_start.jpg
+- OK `VideoTuna keyframe_middle 4`: data/keyframes/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu_middle.jpg
+- OK `VideoTuna keyframe_end 4`: data/keyframes/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu_end.jpg
+- OK `Open-Sora rows`: 22
+- OK `Open-Sora video 1`: 854x480, fps=12/1, duration=6.000000
+- OK `Open-Sora ref 1.1`: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_start.jpg
+- OK `Open-Sora ref 1.2`: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_middle.jpg
+- OK `Open-Sora ref 1.3`: data/keyframes/commons_test/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale/commons_002_Bwlch_Nant_yr_Arian_centre_near_Aberystwyth_Wale_end.jpg
+- OK `Open-Sora video 2`: 586x480, fps=12/1, duration=6.000000
+- OK `Open-Sora ref 2.1`: data/keyframes/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_start.jpg
+- OK `Open-Sora ref 2.2`: data/keyframes/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_middle.jpg
+- OK `Open-Sora ref 2.3`: data/keyframes/commons_test/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B/commons_003_Voorjaar_op_de_boerderij_Weeknummer_72_20_Open_B_end.jpg
+- OK `Open-Sora video 3`: 640x480, fps=12/1, duration=6.000000
+- OK `Open-Sora ref 3.1`: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_start.jpg
+- OK `Open-Sora ref 3.2`: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_middle.jpg
+- OK `Open-Sora ref 3.3`: data/keyframes/commons_test/commons_004_Panoramic_view_of_the_Place_de_l_Concord/commons_004_Panoramic_view_of_the_Place_de_l_Concord_end.jpg
+- OK `Open-Sora video 4`: 600x480, fps=12/1, duration=6.000000
+- OK `Open-Sora ref 4.1`: data/keyframes/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu_start.jpg
+- OK `Open-Sora ref 4.2`: data/keyframes/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu_middle.jpg
+- OK `Open-Sora ref 4.3`: data/keyframes/commons_test/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu/commons_005_Bits_and_Pieces_BP84_With_coach_and_horses_throu_end.jpg

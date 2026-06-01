@@ -1,0 +1,142 @@
+{
+  "project": {
+    "name": "commons_019_Ao_Phang_Nga_National_Park_P1120267",
+    "duration_sec": 3.0,
+    "fps": 12,
+    "width": 854,
+    "height": 480
+  },
+  "generation": {
+    "mode": "multi_keyframe",
+    "base_model": "wan_adapter",
+    "seed": 1000,
+    "guidance_scale": 6.0,
+    "motion_strength": 0.55,
+    "transition_smoothness": 0.75
+  },
+  "segments": [
+    {
+      "id": "seg_001",
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 1.5,
+      "duration_sec": 1.5,
+      "start_keyframe_id": "kf_001",
+      "end_keyframe_id": "kf_002",
+      "prompt": "Ao Phang Nga National Park, Phang Nga Bay, Thailand; opening frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand; middle motion frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1000,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_001",
+          "image_path": "data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_start.jpg",
+          "start_sec": 0.0,
+          "end_sec": 0.4,
+          "prompt": "opening frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_middle.jpg",
+          "start_sec": 1.5,
+          "end_sec": 1.9,
+          "prompt": "middle motion frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_002",
+      "index": 1,
+      "start_sec": 1.5,
+      "end_sec": 2.85,
+      "duration_sec": 1.35,
+      "start_keyframe_id": "kf_002",
+      "end_keyframe_id": "kf_003",
+      "prompt": "Ao Phang Nga National Park, Phang Nga Bay, Thailand; middle motion frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand; ending frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1001,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_002",
+          "image_path": "data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_middle.jpg",
+          "start_sec": 1.5,
+          "end_sec": 1.9,
+          "prompt": "middle motion frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_end.jpg",
+          "start_sec": 2.85,
+          "end_sec": 3.0,
+          "prompt": "ending frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+          "strength": 0.85,
+          "lock_subject": true
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "seg_003",
+      "index": 2,
+      "start_sec": 2.85,
+      "end_sec": 3.0,
+      "duration_sec": 0.1499999999999999,
+      "start_keyframe_id": "kf_003",
+      "end_keyframe_id": null,
+      "prompt": "Ao Phang Nga National Park, Phang Nga Bay, Thailand; ending frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+      "negative_prompt": "flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text",
+      "width": 854,
+      "height": 480,
+      "fps": 12,
+      "seed": 1002,
+      "conditioning": {
+        "mode": "multi_keyframe",
+        "base_model": "wan_adapter",
+        "guidance_scale": 6.0,
+        "motion_strength": 0.55,
+        "transition_smoothness": 0.75,
+        "start_keyframe": {
+          "id": "kf_003",
+          "image_path": "data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_end.jpg",
+          "start_sec": 2.85,
+          "end_sec": 3.0,
+          "prompt": "ending frame, Ao Phang Nga National Park, Phang Nga Bay, Thailand",
+          "strength": 0.85,
+          "lock_subject": true
+        },
+        "end_keyframe": null
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "kf_001: image file does not exist: data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_start.jpg",
+    "kf_002: image file does not exist: data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_middle.jpg",
+    "kf_003: image file does not exist: data/keyframes/commons_test/commons_019_Ao_Phang_Nga_National_Park_P1120267/commons_019_Ao_Phang_Nga_National_Park_P1120267_end.jpg",
+    "gap between keyframes: kf_001 ends at 0.4, kf_002 starts at 1.5",
+    "gap between keyframes: kf_002 ends at 1.9, kf_003 starts at 2.85"
+  ],
+  "errors": []
+}

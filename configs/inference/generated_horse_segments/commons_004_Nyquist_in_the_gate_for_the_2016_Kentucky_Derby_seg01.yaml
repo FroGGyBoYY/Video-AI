@@ -1,0 +1,45 @@
+project:
+  name: commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01
+  duration_sec: 6.000
+  fps: 12
+  width: 854
+  height: 480
+
+global_prompt: >
+  Thoroughbred racehorse, Nyquist, in the starting gate before the running of the 2016 Kentucky Derby.
+
+negative_prompt: >
+  flickering, broken anatomy, unstable background, duplicate limbs, low quality, watermark, unreadable text
+
+keyframes:
+  - id: kf_001
+    image_path: data/keyframes/horse_segments/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01_start.jpg
+    start_sec: 0.000
+    end_sec: 0.400
+    prompt: opening frame, Thoroughbred racehorse, Nyquist, in the starting gate before the running of the 2016 Kentucky Derby
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_002
+    image_path: data/keyframes/horse_segments/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01_middle.jpg
+    start_sec: 3.000
+    end_sec: 3.400
+    prompt: middle motion frame, Thoroughbred racehorse, Nyquist, in the starting gate before the running of the 2016 Kentucky Derby
+    strength: 0.85
+    lock_subject: true
+
+  - id: kf_003
+    image_path: data/keyframes/horse_segments/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01/commons_004_Nyquist_in_the_gate_for_the_2016_Kentucky_Derby_seg01_end.jpg
+    start_sec: 5.850
+    end_sec: 6.000
+    prompt: ending frame, Thoroughbred racehorse, Nyquist, in the starting gate before the running of the 2016 Kentucky Derby
+    strength: 0.85
+    lock_subject: true
+
+generation:
+  mode: multi_keyframe
+  base_model: wan_adapter
+  seed: 1000
+  guidance_scale: 6.0
+  motion_strength: 0.55
+  transition_smoothness: 0.75
